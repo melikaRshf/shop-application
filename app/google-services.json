@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "626103894291",
+    "project_id": "shopapplication-1e310",
+    "storage_bucket": "shopapplication-1e310.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626103894291:android:c434f2d9d6789295529ae6",
+        "android_client_info": {
+          "package_name": "info.melikarashidifard.shopapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7pLQ4EZ1BQHnz4bxGAC5EbzT_F12Tu2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
